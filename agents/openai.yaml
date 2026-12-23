@@ -1,0 +1,14 @@
+interface:
+  display_name: Tài nguyên và địa hình 3D cho game RTS
+  short_description: Dựng cây, mỏ, đường và địa hình 3D đồng bộ cho game
+  default_prompt: Dùng $rts-world-builder dựng cảnh rừng tre ven đường đất dưới chân
+    vách đá cho game RTS.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true
